@@ -1,0 +1,10 @@
+{
+  "name": "c16-demo",
+  "title": "Teletype Games C16 Demo",
+  "author": "Teletype Games",
+  "desc": "A Commodore 16 title card in 6502 assembly: the Teletype Games title with a gold colour wash driven by the TED raster beam, a blinking prompt, and a clean return to BASIC on any key. Fits the C16's 16 KB.",
+  "site": "https://git.teletypegames.org/demos/c16-demo",
+  "repo": "https://git.teletypegames.org/demos/c16-demo",
+  "license": "MIT",
+  "version": "1.0.0"
+}
